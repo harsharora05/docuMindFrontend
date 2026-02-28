@@ -1,0 +1,13 @@
+@import url('https://fonts.googleapis.com/css2?family=Lugrasimo&family=Macondo&family=Pacifico&display=swap');
+@import "tailwindcss";
+
+@theme {
+    --color-lime-50: #C8F04A;
+    --color-gray-50: #666666;
+    --color-gray-100: #2A2A2A;
+    --color-gray-150: #9ea4a6;
+}
+
+* {
+    font-family: Lugrasimo;
+}
